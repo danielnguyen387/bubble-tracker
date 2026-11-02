@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+settings.json
+settings.json.tmp
+.claude/
+out/
+*.part
+
+# video của bên thứ ba: tải bằng tai_video_mau.py (xem examples/real/NGUON_VIDEO.txt)
+examples/real/*.mp4
+examples/real/*.m4a
+*.f140.m4a
+*.f401*.mp4
+*Copy*.mp4

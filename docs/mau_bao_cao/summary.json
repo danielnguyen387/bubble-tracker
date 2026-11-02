@@ -1,0 +1,82 @@
+{
+ "video": "examples/real/pixabay_bubbles.mp4",
+ "exported": "2026-11-02T13:54:10",
+ "duration_s": 10.041666666666666,
+ "calibration": {
+  "mm_per_original_px": 0.020829415574917992,
+  "calibrated": true,
+  "calibration_line_original_px": 960.1805642633227
+ },
+ "counting_line_fraction_of_frame_height": 0.6990000000000001,
+ "roi": [
+  0.0,
+  0.2475,
+  1.0,
+  1.0
+ ],
+ "analysis_scale": 0.20833333333333334,
+ "volume_model": {
+  "name": "ellipsoid",
+  "formula": "pi/6*D_h^2*D_v (one camera, rotational symmetry about the vertical axis assumed)",
+  "depth_m": 0.0,
+  "pressure_factor": 1.0,
+  "rho": 1000.0,
+  "pressure_note": "volumes converted to 1 atm surface pressure; ideal gas, constant temperature"
+ },
+ "direction": {
+  "used": "up",
+  "note": "Hướng nổi chủ đạo: lên (92% track đi lên)."
+ },
+ "min_bubble_mm": 0.5,
+ "bubbles_crossed": 11,
+ "tracks_filtered_too_small": 0,
+ "total_volume_mL": 0.09969170356809927,
+ "total_volume_mL_range": [
+  0.08898655882950675,
+  0.11142974402326677
+ ],
+ "mean_flow_L_min": 0.0005956682702824189,
+ "mean_flow_L_min_range": [
+  0.0005317039199771357,
+  0.0006658042796410962
+ ],
+ "projection": {
+  "per_hour_L": 0.035740096216945134,
+  "per_day_L": 0.8577623092066832,
+  "basis": "extrapolation of this clip's mean flow, not a forecast"
+ },
+ "range_note": "assumption-based bounds (+-1 px on every bubble dimension and on the calibration length); not a statistical confidence interval",
+ "leak_intervals_s": [],
+ "leak_rule": "flow > 0.0 L/min continuously for >= 2.0 s",
+ "quality": {
+  "suspicious_tracks": 52,
+  "suspicious_volume_fraction": 0.979715574199225,
+  "fast_tracks": 0,
+  "fast_fraction": 0.0,
+  "assumed_relative_scale_error": 0.004999059737980318,
+  "calibration_length_known": true
+ },
+ "params": {
+  "model": "ellipsoid",
+  "direction": "up",
+  "depth_m": 0.0,
+  "rho": 1000.0,
+  "pressure_factor": 1.0,
+  "min_d_mm": 0.5,
+  "win": 1.0,
+  "alert_s": 2.0,
+  "thr": 0.0,
+  "px_err": 1.0,
+  "k_mm_per_px": 0.09998119475960636,
+  "line_y": 361.20000000000005
+ },
+ "files": [
+  "bubbles.csv",
+  "detail_per_frame.csv",
+  "flow_over_time.csv",
+  "flow_chart.png",
+  "summary.json",
+  "BAO_CAO.txt"
+ ],
+ "limitations": "single camera; not validated against real reference measurements"
+}

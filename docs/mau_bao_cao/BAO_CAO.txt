@@ -1,0 +1,33 @@
+﻿BÁO CÁO ĐO LƯU LƯỢNG KHÍ TỪ VIDEO BỌT
+============================================================
+Video            : pixabay_bubbles.mp4
+Ngày xuất        : 02/11/2026 13:54
+Thời lượng clip  : 10.04 giây (241 khung, 24.0 khung/giây)
+Calib            : 1 pixel (video gốc) = 0.020829 mm
+Vạch đếm         : ở 70% chiều cao khung gốc
+Mô hình thể tích : ellipsoid: V = π/6 × D_ngang² × D_dọc (1 camera, giả định đối xứng quanh trục đứng)
+Hướng đếm        : up  (Hướng nổi chủ đạo: lên (92% track đi lên).)
+Bọt nhỏ nhất     : 0.5 mm (nhỏ hơn bị loại khỏi lưu lượng; đã loại 0 track)
+Độ sâu           : 0 m (không quy đổi áp suất)
+
+KẾT QUẢ
+------------------------------------------------------------
+Số bọt qua vạch  : 11
+Tổng thể tích    : 0.09969 mL   (khoảng 0.08899 – 0.1114 mL)
+Lưu lượng TB     : 0.0005957 L/min (khoảng 0.0005317 – 0.0006658)
+Ước tính theo giờ: ≈ 0.03574 L/giờ   (ngoại suy từ lưu lượng trung bình của clip)
+Ước tính theo ngày: ≈ 0.8578 L/ngày  (ngoại suy; chỉ đúng nếu rò rỉ giữ nguyên tốc độ như trong clip)
+Khoảng giá trị  : theo GIẢ ĐỊNH sai số ±1 pixel ở mọi kích thước bọt và độ dài đường calib; không phải khoảng tin cậy thống kê.
+Rò rỉ           : không có đoạn nào có lưu lượng > 0 liên tục từ 2 giây
+
+CẢNH BÁO CHẤT LƯỢNG
+------------------------------------------------------------
+• 98% thể tích đến từ track nghi ngờ (diện tích nhảy > 2 lần: bọt dính/tách).
+
+GIỚI HẠN
+------------------------------------------------------------
+• Chỉ dùng một camera nên không đo được chiều sâu bọt; thể tích dựa vào giả định đối xứng, độ chính xác không thể so với hệ thống hai camera.
+• Phần mềm chưa được kiểm chứng trên video thật có số đo đối chứng (lưu lượng kế, đo thể tích).
+• Bọt chồng nhau, bọt trong suốt, khúc xạ qua thành ống, bọt lệch mặt phẳng calib gây sai số không nằm trong khoảng giá trị ở trên.
+• Ước tính theo giờ/ngày chỉ là ngoại suy từ một đoạn video ngắn.
+• Công cụ chỉ quan sát và cảnh báo; không điều khiển thiết bị nào.
